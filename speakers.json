@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 3,
-  "updated": "2026-11-28",
+  "version": 4,
+  "updated": "2026-11-29",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -175,6 +175,22 @@
       "evidence": "[#3](https://github.com/AriaCast/known-speakers/issues/3), reported by a user",
       "reports": {
         "quirks": 1
+      }
+    },
+    {
+      "id": "appletv6-2-airplay-2",
+      "speaker": "AppleTV6,2",
+      "protocol": "AirPlay 2",
+      "status": "supported",
+      "match": {
+        "platform": "AirPlay2",
+        "mentions": [
+          "appletv6,2"
+        ]
+      },
+      "evidence": "[#4](https://github.com/AriaCast/known-speakers/issues/4), reported by a user",
+      "reports": {
+        "supported": 1
       }
     }
   ]
