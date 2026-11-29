@@ -8,7 +8,7 @@ Only behavior somebody reported or a maintainer checked is listed; a speaker tha
 untested, not broken. A status follows the most reported one, so one report does not flip a speaker.
 Entries marked 🔒 are curated by a maintainer: reports are counted but do not change them.
 
-<!-- Generated from speakers.json (list version 4). Do not edit by hand: the bot and
+<!-- Generated from speakers.json (list version 5). Do not edit by hand: the bot and
      `python3 scripts/render_readme.py` keep it current. -->
 
 ## Supported
@@ -21,6 +21,7 @@ Entries marked 🔒 are curated by a maintainer: reports are counted but do not 
 | shairport-sync 🔒 | AirPlay 1 |  |  |  | Maintainer's own test in [#48](https://github.com/AriaCast/AriaCast-app/issues/48); the AirPlay version is not stated there, so it is listed under AirPlay 1 |
 | iMac (iMac20,1) | AirPlay 2 |  |  | 1 supported | [#2](https://github.com/AriaCast/known-speakers/issues/2), reported by a user |
 | AppleTV6,2 | AirPlay 2 |  |  | 1 supported | [#4](https://github.com/AriaCast/known-speakers/issues/4), reported by a user |
+| Google Home Mini | Google Cast |  |  | 1 supported | [#5](https://github.com/AriaCast/known-speakers/issues/5), reported by a user |
 
 ## Supported with quirks
 

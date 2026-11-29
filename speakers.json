@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 4,
+  "version": 5,
   "updated": "2026-11-29",
   "speakers": [
     {
@@ -189,6 +189,22 @@
         ]
       },
       "evidence": "[#4](https://github.com/AriaCast/known-speakers/issues/4), reported by a user",
+      "reports": {
+        "supported": 1
+      }
+    },
+    {
+      "id": "google-home-mini-google-cast",
+      "speaker": "Google Home Mini",
+      "protocol": "Google Cast",
+      "status": "supported",
+      "match": {
+        "platform": "Google Cast",
+        "mentions": [
+          "google home mini"
+        ]
+      },
+      "evidence": "[#5](https://github.com/AriaCast/known-speakers/issues/5), reported by a user",
       "reports": {
         "supported": 1
       }
