@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 5,
-  "updated": "2026-11-29",
+  "version": 6,
+  "updated": "2026-12-06",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -207,6 +207,25 @@
       "evidence": "[#5](https://github.com/AriaCast/known-speakers/issues/5), reported by a user",
       "reports": {
         "supported": 1
+      }
+    },
+    {
+      "id": "sonos-inc-symfonisk-picture-frame-dlna",
+      "speaker": "Sonos, Inc. SYMFONISK Picture frame",
+      "protocol": "DLNA",
+      "status": "quirks",
+      "match": {
+        "platform": "DLNA",
+        "mentions": [
+          "symfonisk picture frame"
+        ]
+      },
+      "symptoms": [
+        "plays for awhile then ends up cutting. it still shows as connected and all but no sound"
+      ],
+      "evidence": "[#8](https://github.com/AriaCast/known-speakers/issues/8), reported by a user",
+      "reports": {
+        "quirks": 1
       }
     }
   ]
