@@ -8,7 +8,7 @@ Only behavior somebody reported or a maintainer checked is listed; a speaker tha
 untested, not broken. A status follows the most reported one, so one report does not flip a speaker.
 Entries marked 🔒 are curated by a maintainer: reports are counted but do not change them.
 
-<!-- Generated from speakers.json (list version 6). Do not edit by hand: the bot and
+<!-- Generated from speakers.json (list version 7). Do not edit by hand: the bot and
      `python3 scripts/render_readme.py` keep it current. -->
 
 ## Supported
@@ -22,6 +22,7 @@ Entries marked 🔒 are curated by a maintainer: reports are counted but do not 
 | iMac (iMac20,1) | AirPlay 2 |  |  | 1 supported | [#2](https://github.com/AriaCast/known-speakers/issues/2), reported by a user |
 | AppleTV6,2 | AirPlay 2 |  |  | 1 supported | [#4](https://github.com/AriaCast/known-speakers/issues/4), reported by a user |
 | Google Home Mini | Google Cast |  |  | 1 supported | [#5](https://github.com/AriaCast/known-speakers/issues/5), reported by a user |
+| Yamaha Corporation RX-V577 | DLNA | perfcect casting on Yamaha RX-V<br><img width="8160" height="3338" alt="17969011976476370783175874379948" src="https://github.com/user-attachments/assets/c6660a95-883f-4bb0-b779-66b2386afb58" /><br>577 |  | 1 supported | [#10](https://github.com/AriaCast/known-speakers/issues/10), reported by a user |
 
 ## Supported with quirks
 

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 6,
-  "updated": "2026-12-06",
+  "version": 7,
+  "updated": "2026-12-10",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -226,6 +226,27 @@
       "evidence": "[#8](https://github.com/AriaCast/known-speakers/issues/8), reported by a user",
       "reports": {
         "quirks": 1
+      }
+    },
+    {
+      "id": "yamaha-corporation-rx-v577-dlna",
+      "speaker": "Yamaha Corporation RX-V577",
+      "protocol": "DLNA",
+      "status": "supported",
+      "match": {
+        "platform": "DLNA",
+        "mentions": [
+          "rx-v577"
+        ]
+      },
+      "symptoms": [
+        "perfcect casting on Yamaha RX-V",
+        "<img width=\"8160\" height=\"3338\" alt=\"17969011976476370783175874379948\" src=\"https://github.com/user-attachments/assets/c6660a95-883f-4bb0-b779-66b2386afb58\" />",
+        "577"
+      ],
+      "evidence": "[#10](https://github.com/AriaCast/known-speakers/issues/10), reported by a user",
+      "reports": {
+        "supported": 1
       }
     }
   ]
