@@ -8,7 +8,7 @@ Only behavior somebody reported or a maintainer checked is listed; a speaker tha
 untested, not broken. A status follows the most reported one, so one report does not flip a speaker.
 Entries marked 🔒 are curated by a maintainer: reports are counted but do not change them.
 
-<!-- Generated from speakers.json (list version 7). Do not edit by hand: the bot and
+<!-- Generated from speakers.json (list version 8). Do not edit by hand: the bot and
      `python3 scripts/render_readme.py` keep it current. -->
 
 ## Supported
@@ -32,6 +32,7 @@ Entries marked 🔒 are curated by a maintainer: reports are counted but do not 
 | Apple TV 🔒 | AirPlay (video) | On Apple TVs that require pairing, casting a video fails with "This AirPlay device requires pairing for video". Audio casting is not affected. | Cast audio only. Video works with Apple TVs that allow unpaired access. |  | Roadmap status table and VideoTargets.kt |
 | ShairportSync | Sendspin | I was listening to music, I paused and when I wanted to replay, nothing hapened. |  | 1 supported with quirks | [#3](https://github.com/AriaCast/known-speakers/issues/3), reported by a user |
 | Sonos, Inc. SYMFONISK Picture frame | DLNA | plays for awhile then ends up cutting. it still shows as connected and all but no sound |  | 1 supported with quirks | [#8](https://github.com/AriaCast/known-speakers/issues/8), reported by a user |
+| AppleTV3,2 | AirPlay 2 | I tried connecting to uxplay-windows, But it doesn't connect |  | 1 supported with quirks | [#11](https://github.com/AriaCast/known-speakers/issues/11), reported by a user |
 
 ## Unsupported
 

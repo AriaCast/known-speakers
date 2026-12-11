@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 7,
-  "updated": "2026-12-10",
+  "version": 8,
+  "updated": "2026-12-11",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -247,6 +247,25 @@
       "evidence": "[#10](https://github.com/AriaCast/known-speakers/issues/10), reported by a user",
       "reports": {
         "supported": 1
+      }
+    },
+    {
+      "id": "appletv3-2-airplay-2",
+      "speaker": "AppleTV3,2",
+      "protocol": "AirPlay 2",
+      "status": "quirks",
+      "match": {
+        "platform": "AirPlay2",
+        "mentions": [
+          "appletv3,2"
+        ]
+      },
+      "symptoms": [
+        "I tried connecting to uxplay-windows, But it doesn't connect"
+      ],
+      "evidence": "[#11](https://github.com/AriaCast/known-speakers/issues/11), reported by a user",
+      "reports": {
+        "quirks": 1
       }
     }
   ]
