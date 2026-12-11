@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 8,
+  "version": 9,
   "updated": "2026-12-11",
   "speakers": [
     {
@@ -264,6 +264,25 @@
         "I tried connecting to uxplay-windows, But it doesn't connect"
       ],
       "evidence": "[#11](https://github.com/AriaCast/known-speakers/issues/11), reported by a user",
+      "reports": {
+        "quirks": 1
+      }
+    },
+    {
+      "id": "wiim-mini-airplay-2",
+      "speaker": "Wiim Mini",
+      "protocol": "AirPlay 2",
+      "status": "quirks",
+      "match": {
+        "platform": "AirPlay2",
+        "mentions": [
+          "wiim mini"
+        ]
+      },
+      "symptoms": [
+        "It does play audio via airplay 1. Android volume mixer does gets confused and adjusts phone speakers volume instead of the streamers volume. You have to click the 3 dots and adjust the volume from there. Sound can cut out momentarily and fi"
+      ],
+      "evidence": "[#12](https://github.com/AriaCast/known-speakers/issues/12), reported by a user",
       "reports": {
         "quirks": 1
       }

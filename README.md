@@ -8,7 +8,7 @@ Only behavior somebody reported or a maintainer checked is listed; a speaker tha
 untested, not broken. A status follows the most reported one, so one report does not flip a speaker.
 Entries marked 🔒 are curated by a maintainer: reports are counted but do not change them.
 
-<!-- Generated from speakers.json (list version 8). Do not edit by hand: the bot and
+<!-- Generated from speakers.json (list version 9). Do not edit by hand: the bot and
      `python3 scripts/render_readme.py` keep it current. -->
 
 ## Supported
@@ -33,6 +33,7 @@ Entries marked 🔒 are curated by a maintainer: reports are counted but do not 
 | ShairportSync | Sendspin | I was listening to music, I paused and when I wanted to replay, nothing hapened. |  | 1 supported with quirks | [#3](https://github.com/AriaCast/known-speakers/issues/3), reported by a user |
 | Sonos, Inc. SYMFONISK Picture frame | DLNA | plays for awhile then ends up cutting. it still shows as connected and all but no sound |  | 1 supported with quirks | [#8](https://github.com/AriaCast/known-speakers/issues/8), reported by a user |
 | AppleTV3,2 | AirPlay 2 | I tried connecting to uxplay-windows, But it doesn't connect |  | 1 supported with quirks | [#11](https://github.com/AriaCast/known-speakers/issues/11), reported by a user |
+| Wiim Mini | AirPlay 2 | It does play audio via airplay 1. Android volume mixer does gets confused and adjusts phone speakers volume instead of the streamers volume. You have to click the 3 dots and adjust the volume from there. Sound can cut out momentarily and fi |  | 1 supported with quirks | [#12](https://github.com/AriaCast/known-speakers/issues/12), reported by a user |
 
 ## Unsupported
 
