@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 9,
-  "updated": "2026-12-11",
+  "version": 10,
+  "updated": "2026-12-14",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -285,6 +285,22 @@
       "evidence": "[#12](https://github.com/AriaCast/known-speakers/issues/12), reported by a user",
       "reports": {
         "quirks": 1
+      }
+    },
+    {
+      "id": "fioo-sr11-dlna",
+      "speaker": "FIOO SR11",
+      "protocol": "DLNA",
+      "status": "supported",
+      "match": {
+        "platform": "DLNA",
+        "mentions": [
+          "fioo sr11"
+        ]
+      },
+      "evidence": "[#14](https://github.com/AriaCast/known-speakers/issues/14), reported by a user",
+      "reports": {
+        "supported": 1
       }
     }
   ]
