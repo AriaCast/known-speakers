@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 10,
-  "updated": "2026-12-14",
+  "version": 11,
+  "updated": "2026-12-15",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -299,6 +299,22 @@
         ]
       },
       "evidence": "[#14](https://github.com/AriaCast/known-speakers/issues/14), reported by a user",
+      "reports": {
+        "supported": 1
+      }
+    },
+    {
+      "id": "denon-avr-x4400h-airplay-2",
+      "speaker": "Denon AVR-X4400H",
+      "protocol": "AirPlay 2",
+      "status": "supported",
+      "match": {
+        "platform": "AirPlay2",
+        "mentions": [
+          "denon avr-x4400h"
+        ]
+      },
+      "evidence": "[#15](https://github.com/AriaCast/known-speakers/issues/15), reported by a user",
       "reports": {
         "supported": 1
       }
