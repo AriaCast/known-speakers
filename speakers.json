@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 11,
-  "updated": "2026-12-15",
+  "version": 12,
+  "updated": "2026-12-16",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -315,6 +315,22 @@
         ]
       },
       "evidence": "[#15](https://github.com/AriaCast/known-speakers/issues/15), reported by a user",
+      "reports": {
+        "supported": 1
+      }
+    },
+    {
+      "id": "riva-stadium-airplay-1",
+      "speaker": "RIVA STADIUM",
+      "protocol": "AirPlay 1",
+      "status": "supported",
+      "match": {
+        "platform": "AirPlay",
+        "mentions": [
+          "riva stadium"
+        ]
+      },
+      "evidence": "[#16](https://github.com/AriaCast/known-speakers/issues/16), reported by a user",
       "reports": {
         "supported": 1
       }
