@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 12,
-  "updated": "2026-12-16",
+  "version": 13,
+  "updated": "2026-12-20",
   "speakers": [
     {
       "id": "sonos-airplay2",
@@ -333,6 +333,31 @@
       "evidence": "[#16](https://github.com/AriaCast/known-speakers/issues/16), reported by a user",
       "reports": {
         "supported": 1
+      }
+    },
+    {
+      "id": "control4-shairbridge-airplay-1",
+      "speaker": "Control4 Shairbridge",
+      "protocol": "AirPlay 1",
+      "status": "unsupported",
+      "match": {
+        "platform": "AirPlay",
+        "mentions": [
+          "control4 shairbridge"
+        ]
+      },
+      "symptoms": [
+        "Casting error.",
+        "Session end: Control4 after 6 s (finished)",
+        "11:53:41.020 HANDSHAKE",
+        "AirPlay Control4 failed: ANNOUNCE rejected: 400 Error",
+        "11:53:41.019 HANDSHAKE",
+        "[RaopClient] 192.168.1.100 Apple-Response verified=true",
+        "11:53:41.014 HANDSHAKE"
+      ],
+      "evidence": "[#18](https://github.com/AriaCast/known-speakers/issues/18), reported by a user",
+      "reports": {
+        "unsupported": 1
       }
     }
   ]

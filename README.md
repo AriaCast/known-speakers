@@ -8,7 +8,7 @@ Only behavior somebody reported or a maintainer checked is listed; a speaker tha
 untested, not broken. A status follows the most reported one, so one report does not flip a speaker.
 Entries marked 🔒 are curated by a maintainer: reports are counted but do not change them.
 
-<!-- Generated from speakers.json (list version 12). Do not edit by hand: the bot and
+<!-- Generated from speakers.json (list version 13). Do not edit by hand: the bot and
      `python3 scripts/render_readme.py` keep it current. -->
 
 ## Supported
@@ -43,6 +43,7 @@ Entries marked 🔒 are curated by a maintainer: reports are counted but do not 
 | Speaker | Protocol | If it goes wrong | What to do | Reports | Evidence |
 |---|---|---|---|---|---|
 | Amazon Echo Show 5 (1st gen), Echo Hub 🔒 | No local protocol | The speaker does not appear in AriaCast, and it has no AirPlay. | Bluetooth is the only local way in, and AriaCast does not send to Bluetooth speakers yet. |  | Maintainer's own devices; Alexa has no local streaming protocol |
+| Control4 Shairbridge | AirPlay 1 | Casting error.<br>Session end: Control4 after 6 s (finished)<br>11:53:41.020 HANDSHAKE<br>AirPlay Control4 failed: ANNOUNCE rejected: 400 Error<br>11:53:41.019 HANDSHAKE<br>[RaopClient] 192.168.1.100 Apple-Response verified=true<br>11:53:41.014 HANDSHAKE |  | 1 unsupported | [#18](https://github.com/AriaCast/known-speakers/issues/18), reported by a user |
 
 ## Add or confirm a speaker
 
